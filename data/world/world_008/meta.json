@@ -1,0 +1,235 @@
+{
+  "seed": 42008,
+  "promo": {
+    "category": "Toys",
+    "discount": 30
+  },
+  "project": {
+    "codename": "Saffron",
+    "budget": 865000
+  },
+  "shipping": {
+    "Bengaluru": 75,
+    "Delhi": 75,
+    "Kolkata": 40,
+    "Chennai": 120
+  },
+  "gst": {
+    "category": "Books",
+    "rate": 28
+  },
+  "employees": [
+    [
+      "Dev Kulkarni",
+      "HR",
+      109000,
+      14
+    ],
+    [
+      "Arjun Reddy",
+      "Marketing",
+      131000,
+      4
+    ],
+    [
+      "Meera Mehta",
+      "Sales",
+      75500,
+      1
+    ],
+    [
+      "Riya Rao",
+      "Engineering",
+      42000,
+      3
+    ],
+    [
+      "Nisha Nair",
+      "Sales",
+      75500,
+      12
+    ],
+    [
+      "Riya Iyer",
+      "Sales",
+      54000,
+      0
+    ],
+    [
+      "Meera Sharma",
+      "Finance",
+      127500,
+      13
+    ],
+    [
+      "Neel Khan",
+      "Engineering",
+      83000,
+      8
+    ],
+    [
+      "Neel Sharma",
+      "Engineering",
+      94500,
+      12
+    ],
+    [
+      "Vikram Nair",
+      "Sales",
+      138000,
+      3
+    ],
+    [
+      "Isha Rao",
+      "Marketing",
+      31500,
+      12
+    ],
+    [
+      "Riya Singh",
+      "Finance",
+      137500,
+      11
+    ],
+    [
+      "Anaya Singh",
+      "Marketing",
+      83000,
+      5
+    ],
+    [
+      "Aditya Singh",
+      "Marketing",
+      133500,
+      15
+    ],
+    [
+      "Kabir Iyer",
+      "Engineering",
+      71500,
+      4
+    ],
+    [
+      "Kabir Joshi",
+      "Sales",
+      77000,
+      4
+    ],
+    [
+      "Zoya Kulkarni",
+      "Finance",
+      85000,
+      5
+    ],
+    [
+      "Vikram Rao",
+      "Engineering",
+      141000,
+      7
+    ],
+    [
+      "Neel Nair",
+      "HR",
+      122000,
+      7
+    ],
+    [
+      "Meera Khan",
+      "Finance",
+      37500,
+      15
+    ],
+    [
+      "Isha Patel",
+      "Sales",
+      77500,
+      0
+    ],
+    [
+      "Pooja Khan",
+      "Marketing",
+      143000,
+      2
+    ],
+    [
+      "Kabir Rao",
+      "Marketing",
+      46000,
+      0
+    ],
+    [
+      "Rohan Mehta",
+      "Sales",
+      34000,
+      2
+    ],
+    [
+      "Nisha Das",
+      "Finance",
+      72000,
+      3
+    ],
+    [
+      "Dev Patel",
+      "Marketing",
+      108000,
+      14
+    ],
+    [
+      "Aarav Mehta",
+      "HR",
+      107000,
+      14
+    ],
+    [
+      "Dev Reddy",
+      "Finance",
+      65000,
+      6
+    ],
+    [
+      "Arjun Sharma",
+      "HR",
+      115000,
+      1
+    ],
+    [
+      "Karan Mehta",
+      "Marketing",
+      146500,
+      4
+    ]
+  ],
+  "inventory": {
+    "Eco Charger": 75,
+    "Smart Charger": 95,
+    "Pro Speaker": 21,
+    "Lite Webcam": 88,
+    "Pro Headphones": 4,
+    "Mini Novel": 105,
+    "Lite Comic": 26,
+    "Ultra Comic": 39,
+    "Classic Biography": 80,
+    "Prime Biography": 60,
+    "Mini Scarf": 1,
+    "Eco Hoodie": 14,
+    "Smart Jeans": 67,
+    "Prime Scarf": 62,
+    "Smart Jacket": 39,
+    "Pro Vase": 49,
+    "Ultra Mug": 18,
+    "Eco Lamp": 53,
+    "Nova Lamp": 101,
+    "Classic Lamp": 11,
+    "Classic Helmet": 88,
+    "Pro Helmet": 80,
+    "Ultra Racket": 6,
+    "Mini Helmet": 57,
+    "Mini Football": 90,
+    "Ultra Blocks": 3,
+    "Smart Puzzle": 46,
+    "Zen Puzzle": 119,
+    "Prime Doll": 91,
+    "Classic Blocks": 95
+  }
+}

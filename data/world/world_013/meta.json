@@ -1,0 +1,235 @@
+{
+  "seed": 42013,
+  "promo": {
+    "category": "Home",
+    "discount": 12
+  },
+  "project": {
+    "codename": "Monsoon",
+    "budget": 835000
+  },
+  "shipping": {
+    "Mumbai": 75,
+    "Delhi": 40,
+    "Chennai": 75,
+    "Jaipur": 80
+  },
+  "gst": {
+    "category": "Clothing",
+    "rate": 5
+  },
+  "employees": [
+    [
+      "Diya Iyer",
+      "Engineering",
+      81500,
+      2
+    ],
+    [
+      "Zoya Iyer",
+      "Marketing",
+      142000,
+      10
+    ],
+    [
+      "Dev Reddy",
+      "Finance",
+      46500,
+      5
+    ],
+    [
+      "Nisha Bose",
+      "HR",
+      106000,
+      2
+    ],
+    [
+      "Pooja Bose",
+      "Marketing",
+      115000,
+      6
+    ],
+    [
+      "Riya Bose",
+      "Marketing",
+      66500,
+      6
+    ],
+    [
+      "Aarav Kulkarni",
+      "Sales",
+      144000,
+      15
+    ],
+    [
+      "Karan Bose",
+      "Marketing",
+      63000,
+      1
+    ],
+    [
+      "Riya Mehta",
+      "Marketing",
+      41000,
+      0
+    ],
+    [
+      "Meera Kulkarni",
+      "HR",
+      146000,
+      12
+    ],
+    [
+      "Dev Singh",
+      "HR",
+      78000,
+      0
+    ],
+    [
+      "Sara Gupta",
+      "Finance",
+      93000,
+      4
+    ],
+    [
+      "Zoya Sharma",
+      "Finance",
+      89500,
+      8
+    ],
+    [
+      "Zoya Rao",
+      "Engineering",
+      102000,
+      0
+    ],
+    [
+      "Karan Reddy",
+      "Sales",
+      73000,
+      0
+    ],
+    [
+      "Arjun Shah",
+      "HR",
+      106000,
+      3
+    ],
+    [
+      "Rohan Sharma",
+      "Finance",
+      97000,
+      1
+    ],
+    [
+      "Aarav Das",
+      "Engineering",
+      102000,
+      10
+    ],
+    [
+      "Nisha Reddy",
+      "HR",
+      46500,
+      15
+    ],
+    [
+      "Aarav Patel",
+      "HR",
+      90000,
+      15
+    ],
+    [
+      "Tara Singh",
+      "HR",
+      132500,
+      5
+    ],
+    [
+      "Neel Khan",
+      "Finance",
+      70500,
+      1
+    ],
+    [
+      "Tara Joshi",
+      "Marketing",
+      62000,
+      6
+    ],
+    [
+      "Anaya Rao",
+      "HR",
+      145500,
+      6
+    ],
+    [
+      "Rohan Patel",
+      "Marketing",
+      107000,
+      2
+    ],
+    [
+      "Kabir Patel",
+      "Finance",
+      95500,
+      3
+    ],
+    [
+      "Meera Reddy",
+      "HR",
+      97000,
+      14
+    ],
+    [
+      "Dev Patel",
+      "Marketing",
+      93000,
+      4
+    ],
+    [
+      "Karan Rao",
+      "HR",
+      56000,
+      4
+    ],
+    [
+      "Aditya Mehta",
+      "Marketing",
+      74500,
+      7
+    ]
+  ],
+  "inventory": {
+    "Classic Keyboard": 82,
+    "Nova Mouse": 6,
+    "Ultra Speaker": 61,
+    "Smart Webcam": 33,
+    "Smart Mouse": 13,
+    "Nova Workbook": 6,
+    "Nova Biography": 65,
+    "Nova Comic": 73,
+    "Prime Comic": 120,
+    "Classic Cookbook": 116,
+    "Prime Scarf": 64,
+    "Ultra Cap": 108,
+    "Eco Jeans": 74,
+    "Pro Scarf": 44,
+    "Classic Jacket": 100,
+    "Pro Kettle": 113,
+    "Prime Cushion": 50,
+    "Classic Lamp": 22,
+    "Lite Cushion": 7,
+    "Classic Kettle": 104,
+    "Eco Racket": 42,
+    "Nova Racket": 24,
+    "Zen Bottle": 32,
+    "Mini Yoga Mat": 13,
+    "Classic Yoga Mat": 109,
+    "Smart Yo-Yo": 3,
+    "Zen Robot": 106,
+    "Nova Blocks": 11,
+    "Classic Doll": 28,
+    "Lite Kite": 27
+  }
+}

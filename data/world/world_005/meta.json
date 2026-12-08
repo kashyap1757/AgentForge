@@ -1,0 +1,235 @@
+{
+  "seed": 42005,
+  "promo": {
+    "category": "Electronics",
+    "discount": 30
+  },
+  "project": {
+    "codename": "Comet",
+    "budget": 680000
+  },
+  "shipping": {
+    "Mumbai": 80,
+    "Bengaluru": 40,
+    "Jaipur": 50,
+    "Delhi": 60
+  },
+  "gst": {
+    "category": "Toys",
+    "rate": 18
+  },
+  "employees": [
+    [
+      "Meera Nair",
+      "Finance",
+      56000,
+      3
+    ],
+    [
+      "Anaya Patel",
+      "Sales",
+      130500,
+      14
+    ],
+    [
+      "Nisha Iyer",
+      "Engineering",
+      125500,
+      15
+    ],
+    [
+      "Pooja Das",
+      "Finance",
+      64000,
+      5
+    ],
+    [
+      "Sara Gupta",
+      "Marketing",
+      90000,
+      14
+    ],
+    [
+      "Neel Rao",
+      "Sales",
+      84500,
+      10
+    ],
+    [
+      "Vikram Bose",
+      "Finance",
+      113000,
+      15
+    ],
+    [
+      "Aarav Sharma",
+      "Finance",
+      36500,
+      1
+    ],
+    [
+      "Kabir Singh",
+      "Sales",
+      142000,
+      5
+    ],
+    [
+      "Sara Kulkarni",
+      "Marketing",
+      102500,
+      1
+    ],
+    [
+      "Karan Shah",
+      "Finance",
+      95500,
+      13
+    ],
+    [
+      "Rohan Reddy",
+      "Sales",
+      134500,
+      2
+    ],
+    [
+      "Nisha Joshi",
+      "Marketing",
+      106000,
+      10
+    ],
+    [
+      "Pooja Reddy",
+      "Marketing",
+      126500,
+      6
+    ],
+    [
+      "Pooja Iyer",
+      "Marketing",
+      110000,
+      3
+    ],
+    [
+      "Karan Singh",
+      "HR",
+      99500,
+      4
+    ],
+    [
+      "Neel Iyer",
+      "Sales",
+      106500,
+      14
+    ],
+    [
+      "Aditya Kulkarni",
+      "Engineering",
+      141500,
+      1
+    ],
+    [
+      "Aditya Bose",
+      "Marketing",
+      71500,
+      5
+    ],
+    [
+      "Yash Bose",
+      "Finance",
+      81000,
+      11
+    ],
+    [
+      "Rohan Das",
+      "Finance",
+      133500,
+      13
+    ],
+    [
+      "Arjun Sharma",
+      "Marketing",
+      64000,
+      15
+    ],
+    [
+      "Isha Sharma",
+      "Marketing",
+      109500,
+      3
+    ],
+    [
+      "Anaya Das",
+      "Sales",
+      31500,
+      12
+    ],
+    [
+      "Arjun Patel",
+      "Engineering",
+      127000,
+      4
+    ],
+    [
+      "Diya Joshi",
+      "Marketing",
+      142500,
+      6
+    ],
+    [
+      "Diya Mehta",
+      "Finance",
+      52000,
+      13
+    ],
+    [
+      "Arjun Shah",
+      "Engineering",
+      93500,
+      3
+    ],
+    [
+      "Karan Khan",
+      "Engineering",
+      115500,
+      1
+    ],
+    [
+      "Kabir Kulkarni",
+      "Finance",
+      149000,
+      8
+    ]
+  ],
+  "inventory": {
+    "Prime Headphones": 51,
+    "Nova Keyboard": 18,
+    "Prime Keyboard": 73,
+    "Ultra Webcam": 103,
+    "Mini Headphones": 51,
+    "Pro Cookbook": 55,
+    "Pro Workbook": 30,
+    "Zen Biography": 85,
+    "Prime Biography": 87,
+    "Zen Atlas": 49,
+    "Mini Hoodie": 39,
+    "Prime T-Shirt": 95,
+    "Pro Hoodie": 91,
+    "Pro Jacket": 67,
+    "Nova Jeans": 33,
+    "Ultra Kettle": 18,
+    "Ultra Lamp": 100,
+    "Mini Vase": 97,
+    "Ultra Mug": 94,
+    "Nova Kettle": 79,
+    "Ultra Football": 41,
+    "Eco Bottle": 51,
+    "Eco Football": 22,
+    "Nova Dumbbell": 107,
+    "Smart Yoga Mat": 97,
+    "Pro Puzzle": 59,
+    "Smart Blocks": 91,
+    "Ultra Puzzle": 69,
+    "Ultra Blocks": 81,
+    "Lite Kite": 78
+  }
+}

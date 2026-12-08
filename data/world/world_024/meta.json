@@ -1,0 +1,235 @@
+{
+  "seed": 42024,
+  "promo": {
+    "category": "Electronics",
+    "discount": 25
+  },
+  "project": {
+    "codename": "Lotus",
+    "budget": 275000
+  },
+  "shipping": {
+    "Bengaluru": 75,
+    "Jaipur": 75,
+    "Hyderabad": 60,
+    "Kolkata": 50
+  },
+  "gst": {
+    "category": "Home",
+    "rate": 5
+  },
+  "employees": [
+    [
+      "Isha Bose",
+      "Finance",
+      121000,
+      8
+    ],
+    [
+      "Arjun Singh",
+      "Finance",
+      59500,
+      5
+    ],
+    [
+      "Meera Rao",
+      "Engineering",
+      134000,
+      1
+    ],
+    [
+      "Kabir Gupta",
+      "HR",
+      56500,
+      5
+    ],
+    [
+      "Nisha Patel",
+      "Marketing",
+      130000,
+      9
+    ],
+    [
+      "Aarav Joshi",
+      "Engineering",
+      90500,
+      9
+    ],
+    [
+      "Karan Reddy",
+      "Finance",
+      69000,
+      3
+    ],
+    [
+      "Anaya Sharma",
+      "Sales",
+      103000,
+      6
+    ],
+    [
+      "Kabir Joshi",
+      "Sales",
+      59500,
+      5
+    ],
+    [
+      "Aarav Iyer",
+      "HR",
+      122000,
+      3
+    ],
+    [
+      "Arjun Khan",
+      "Finance",
+      72500,
+      1
+    ],
+    [
+      "Aditya Kulkarni",
+      "HR",
+      92500,
+      9
+    ],
+    [
+      "Zoya Nair",
+      "Engineering",
+      57000,
+      5
+    ],
+    [
+      "Dev Singh",
+      "Sales",
+      112500,
+      5
+    ],
+    [
+      "Pooja Nair",
+      "Finance",
+      66000,
+      12
+    ],
+    [
+      "Aarav Reddy",
+      "Marketing",
+      107500,
+      9
+    ],
+    [
+      "Yash Iyer",
+      "HR",
+      60500,
+      4
+    ],
+    [
+      "Isha Sharma",
+      "Finance",
+      66000,
+      15
+    ],
+    [
+      "Isha Reddy",
+      "Finance",
+      134000,
+      13
+    ],
+    [
+      "Rohan Khan",
+      "Sales",
+      30000,
+      4
+    ],
+    [
+      "Aarav Mehta",
+      "HR",
+      36500,
+      15
+    ],
+    [
+      "Vikram Rao",
+      "Marketing",
+      43000,
+      7
+    ],
+    [
+      "Neel Khan",
+      "HR",
+      62500,
+      3
+    ],
+    [
+      "Kabir Sharma",
+      "Marketing",
+      56500,
+      12
+    ],
+    [
+      "Sara Rao",
+      "HR",
+      101500,
+      13
+    ],
+    [
+      "Zoya Singh",
+      "Sales",
+      54500,
+      6
+    ],
+    [
+      "Neel Gupta",
+      "Marketing",
+      38500,
+      1
+    ],
+    [
+      "Diya Joshi",
+      "Sales",
+      113500,
+      9
+    ],
+    [
+      "Isha Singh",
+      "Finance",
+      132000,
+      7
+    ],
+    [
+      "Neel Nair",
+      "Finance",
+      110000,
+      8
+    ]
+  ],
+  "inventory": {
+    "Prime Keyboard": 25,
+    "Mini Webcam": 60,
+    "Mini Charger": 18,
+    "Zen Webcam": 8,
+    "Lite Keyboard": 105,
+    "Nova Workbook": 96,
+    "Mini Biography": 69,
+    "Ultra Novel": 107,
+    "Nova Novel": 57,
+    "Pro Comic": 78,
+    "Classic Jeans": 24,
+    "Nova Cap": 26,
+    "Smart Scarf": 71,
+    "Mini Jeans": 106,
+    "Mini Jacket": 72,
+    "Prime Cushion": 74,
+    "Ultra Lamp": 86,
+    "Pro Kettle": 93,
+    "Ultra Cushion": 21,
+    "Smart Mug": 39,
+    "Mini Dumbbell": 79,
+    "Pro Yoga Mat": 32,
+    "Ultra Yoga Mat": 44,
+    "Ultra Bottle": 107,
+    "Pro Bottle": 44,
+    "Classic Puzzle": 48,
+    "Zen Blocks": 46,
+    "Classic Kite": 42,
+    "Mini Puzzle": 42,
+    "Nova Doll": 76
+  }
+}

@@ -1,0 +1,5 @@
+Internal project memo
+
+Project codename: Orchid.
+Approved budget: 470000 INR.
+Owner: Dev Bose.

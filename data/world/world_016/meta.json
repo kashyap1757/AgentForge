@@ -1,0 +1,235 @@
+{
+  "seed": 42016,
+  "promo": {
+    "category": "Sports",
+    "discount": 5
+  },
+  "project": {
+    "codename": "Saffron",
+    "budget": 145000
+  },
+  "shipping": {
+    "Bengaluru": 75,
+    "Mumbai": 50,
+    "Chennai": 50,
+    "Pune": 99
+  },
+  "gst": {
+    "category": "Electronics",
+    "rate": 5
+  },
+  "employees": [
+    [
+      "Tara Sharma",
+      "Marketing",
+      115000,
+      6
+    ],
+    [
+      "Dev Sharma",
+      "HR",
+      89000,
+      14
+    ],
+    [
+      "Nisha Sharma",
+      "HR",
+      139500,
+      2
+    ],
+    [
+      "Yash Kulkarni",
+      "Sales",
+      125500,
+      10
+    ],
+    [
+      "Riya Reddy",
+      "Finance",
+      81000,
+      5
+    ],
+    [
+      "Nisha Kulkarni",
+      "Engineering",
+      32500,
+      8
+    ],
+    [
+      "Arjun Iyer",
+      "Marketing",
+      119500,
+      13
+    ],
+    [
+      "Isha Mehta",
+      "HR",
+      53000,
+      13
+    ],
+    [
+      "Sara Rao",
+      "Engineering",
+      129500,
+      6
+    ],
+    [
+      "Arjun Bose",
+      "HR",
+      83000,
+      9
+    ],
+    [
+      "Arjun Patel",
+      "HR",
+      34000,
+      10
+    ],
+    [
+      "Yash Patel",
+      "Engineering",
+      92500,
+      14
+    ],
+    [
+      "Vikram Singh",
+      "Engineering",
+      70500,
+      8
+    ],
+    [
+      "Riya Patel",
+      "Sales",
+      136500,
+      10
+    ],
+    [
+      "Pooja Das",
+      "Sales",
+      56000,
+      1
+    ],
+    [
+      "Pooja Sharma",
+      "Sales",
+      82500,
+      10
+    ],
+    [
+      "Diya Patel",
+      "Engineering",
+      100000,
+      12
+    ],
+    [
+      "Meera Bose",
+      "HR",
+      148000,
+      15
+    ],
+    [
+      "Rohan Bose",
+      "Finance",
+      122500,
+      8
+    ],
+    [
+      "Nisha Nair",
+      "Engineering",
+      95500,
+      15
+    ],
+    [
+      "Tara Gupta",
+      "Finance",
+      129000,
+      1
+    ],
+    [
+      "Kabir Nair",
+      "Finance",
+      111500,
+      14
+    ],
+    [
+      "Diya Nair",
+      "Sales",
+      115000,
+      14
+    ],
+    [
+      "Yash Reddy",
+      "Finance",
+      56000,
+      2
+    ],
+    [
+      "Neel Nair",
+      "HR",
+      138000,
+      15
+    ],
+    [
+      "Rohan Shah",
+      "HR",
+      114000,
+      9
+    ],
+    [
+      "Aditya Das",
+      "Marketing",
+      104000,
+      11
+    ],
+    [
+      "Diya Das",
+      "Finance",
+      137500,
+      0
+    ],
+    [
+      "Anaya Singh",
+      "Engineering",
+      134500,
+      15
+    ],
+    [
+      "Zoya Kulkarni",
+      "Marketing",
+      110500,
+      7
+    ]
+  ],
+  "inventory": {
+    "Lite Headphones": 19,
+    "Mini Headphones": 77,
+    "Eco Mouse": 19,
+    "Pro Keyboard": 108,
+    "Classic Mouse": 11,
+    "Mini Cookbook": 120,
+    "Lite Atlas": 78,
+    "Smart Biography": 96,
+    "Nova Atlas": 6,
+    "Pro Novel": 67,
+    "Smart Jeans": 40,
+    "Eco Cap": 12,
+    "Prime Scarf": 28,
+    "Smart Hoodie": 92,
+    "Smart T-Shirt": 28,
+    "Prime Mug": 66,
+    "Pro Clock": 0,
+    "Lite Mug": 98,
+    "Pro Lamp": 6,
+    "Prime Cushion": 71,
+    "Zen Dumbbell": 11,
+    "Eco Football": 30,
+    "Lite Racket": 31,
+    "Prime Dumbbell": 60,
+    "Zen Racket": 15,
+    "Smart Puzzle": 23,
+    "Zen Kite": 19,
+    "Mini Kite": 50,
+    "Zen Robot": 80,
+    "Ultra Robot": 55
+  }
+}

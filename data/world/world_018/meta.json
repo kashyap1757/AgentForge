@@ -1,0 +1,235 @@
+{
+  "seed": 42018,
+  "promo": {
+    "category": "Electronics",
+    "discount": 10
+  },
+  "project": {
+    "codename": "Falcon",
+    "budget": 760000
+  },
+  "shipping": {
+    "Bengaluru": 80,
+    "Jaipur": 60,
+    "Chennai": 50,
+    "Delhi": 60
+  },
+  "gst": {
+    "category": "Books",
+    "rate": 18
+  },
+  "employees": [
+    [
+      "Pooja Das",
+      "Sales",
+      140500,
+      7
+    ],
+    [
+      "Meera Reddy",
+      "Engineering",
+      107500,
+      4
+    ],
+    [
+      "Nisha Iyer",
+      "HR",
+      44500,
+      9
+    ],
+    [
+      "Karan Iyer",
+      "Sales",
+      136500,
+      10
+    ],
+    [
+      "Arjun Mehta",
+      "HR",
+      104500,
+      0
+    ],
+    [
+      "Arjun Bose",
+      "Engineering",
+      55000,
+      11
+    ],
+    [
+      "Tara Iyer",
+      "HR",
+      141000,
+      7
+    ],
+    [
+      "Tara Kulkarni",
+      "Finance",
+      134500,
+      10
+    ],
+    [
+      "Diya Nair",
+      "Engineering",
+      69000,
+      10
+    ],
+    [
+      "Karan Mehta",
+      "Finance",
+      45000,
+      4
+    ],
+    [
+      "Diya Kulkarni",
+      "Marketing",
+      75000,
+      8
+    ],
+    [
+      "Isha Rao",
+      "HR",
+      138500,
+      9
+    ],
+    [
+      "Aditya Khan",
+      "Marketing",
+      124500,
+      11
+    ],
+    [
+      "Dev Patel",
+      "Finance",
+      83500,
+      4
+    ],
+    [
+      "Karan Nair",
+      "Finance",
+      119000,
+      5
+    ],
+    [
+      "Diya Bose",
+      "Finance",
+      108500,
+      2
+    ],
+    [
+      "Yash Iyer",
+      "Marketing",
+      54000,
+      12
+    ],
+    [
+      "Isha Reddy",
+      "Sales",
+      81500,
+      0
+    ],
+    [
+      "Isha Nair",
+      "Sales",
+      141000,
+      6
+    ],
+    [
+      "Dev Reddy",
+      "HR",
+      80500,
+      9
+    ],
+    [
+      "Pooja Mehta",
+      "Marketing",
+      129500,
+      8
+    ],
+    [
+      "Aarav Reddy",
+      "Finance",
+      113000,
+      2
+    ],
+    [
+      "Yash Joshi",
+      "Engineering",
+      88500,
+      15
+    ],
+    [
+      "Kabir Nair",
+      "Sales",
+      145500,
+      3
+    ],
+    [
+      "Dev Khan",
+      "HR",
+      116500,
+      15
+    ],
+    [
+      "Isha Khan",
+      "Sales",
+      89500,
+      5
+    ],
+    [
+      "Aarav Sharma",
+      "Sales",
+      46000,
+      10
+    ],
+    [
+      "Yash Rao",
+      "Engineering",
+      42000,
+      0
+    ],
+    [
+      "Zoya Kulkarni",
+      "HR",
+      46500,
+      8
+    ],
+    [
+      "Isha Sharma",
+      "HR",
+      120000,
+      12
+    ]
+  ],
+  "inventory": {
+    "Lite Mouse": 113,
+    "Nova Charger": 72,
+    "Nova Keyboard": 26,
+    "Classic Mouse": 99,
+    "Zen Keyboard": 104,
+    "Smart Comic": 50,
+    "Lite Atlas": 69,
+    "Nova Novel": 114,
+    "Ultra Biography": 104,
+    "Lite Biography": 24,
+    "Smart T-Shirt": 13,
+    "Lite Jeans": 53,
+    "Pro T-Shirt": 105,
+    "Pro Cap": 108,
+    "Prime Hoodie": 12,
+    "Zen Vase": 119,
+    "Pro Lamp": 116,
+    "Classic Vase": 101,
+    "Classic Lamp": 116,
+    "Eco Clock": 94,
+    "Eco Yoga Mat": 114,
+    "Mini Yoga Mat": 62,
+    "Pro Racket": 38,
+    "Nova Helmet": 35,
+    "Lite Dumbbell": 36,
+    "Ultra Robot": 67,
+    "Mini Robot": 77,
+    "Lite Puzzle": 60,
+    "Eco Kite": 39,
+    "Lite Yo-Yo": 97
+  }
+}

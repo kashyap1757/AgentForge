@@ -1,0 +1,27 @@
+{
+  "n": 6,
+  "success_rate": 0.1667,
+  "tool_call_validity": 0.9,
+  "tool_call_success": 0.36,
+  "avg_steps": 8.5,
+  "avg_latency_s": 309.49,
+  "avg_completion_tokens": 1391.2,
+  "failure_modes": {
+    "tool_error_loop": 1,
+    "answered_without_tools": 1,
+    "no_final_answer": 2,
+    "wrong_answer": 1,
+    "success": 1
+  },
+  "success_by_template": {
+    "category_avg_price_top_units": 0.0,
+    "dept_above_avg_order": 0.0,
+    "dept_median_salary": 0.0,
+    "discount_revenue": 0.0,
+    "month_orders_city": 0.0,
+    "top_customer_city": 1.0
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "tag": "student_base",
+  "bench": "tasks"
+}

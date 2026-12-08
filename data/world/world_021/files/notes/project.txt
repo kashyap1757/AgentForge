@@ -1,0 +1,5 @@
+Internal project memo
+
+Project codename: Granite.
+Approved budget: 305000 INR.
+Owner: Yash Kulkarni.

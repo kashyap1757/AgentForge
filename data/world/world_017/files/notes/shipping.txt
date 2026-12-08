@@ -1,0 +1,6 @@
+Logistics notes
+
+Shipping fee per order to Kolkata is 40 INR.
+Shipping fee per order to Pune is 60 INR.
+Shipping fee per order to Jaipur is 99 INR.
+Shipping fee per order to Bengaluru is 80 INR.

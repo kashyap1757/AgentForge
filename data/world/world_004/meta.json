@@ -1,0 +1,235 @@
+{
+  "seed": 42004,
+  "promo": {
+    "category": "Electronics",
+    "discount": 15
+  },
+  "project": {
+    "codename": "Orchid",
+    "budget": 950000
+  },
+  "shipping": {
+    "Mumbai": 75,
+    "Pune": 80,
+    "Jaipur": 40,
+    "Bengaluru": 50
+  },
+  "gst": {
+    "category": "Books",
+    "rate": 12
+  },
+  "employees": [
+    [
+      "Karan Gupta",
+      "Marketing",
+      94000,
+      3
+    ],
+    [
+      "Rohan Khan",
+      "Engineering",
+      96500,
+      6
+    ],
+    [
+      "Aarav Gupta",
+      "Marketing",
+      146000,
+      5
+    ],
+    [
+      "Tara Reddy",
+      "HR",
+      101500,
+      12
+    ],
+    [
+      "Rohan Gupta",
+      "Marketing",
+      88500,
+      4
+    ],
+    [
+      "Arjun Sharma",
+      "Sales",
+      126500,
+      12
+    ],
+    [
+      "Aditya Singh",
+      "Engineering",
+      38000,
+      1
+    ],
+    [
+      "Tara Das",
+      "HR",
+      134000,
+      14
+    ],
+    [
+      "Vikram Iyer",
+      "Finance",
+      148500,
+      1
+    ],
+    [
+      "Riya Khan",
+      "Sales",
+      144500,
+      0
+    ],
+    [
+      "Zoya Shah",
+      "Engineering",
+      138000,
+      12
+    ],
+    [
+      "Aditya Rao",
+      "HR",
+      72000,
+      2
+    ],
+    [
+      "Dev Sharma",
+      "HR",
+      46500,
+      12
+    ],
+    [
+      "Diya Nair",
+      "Marketing",
+      97000,
+      8
+    ],
+    [
+      "Sara Shah",
+      "HR",
+      31500,
+      4
+    ],
+    [
+      "Dev Reddy",
+      "Finance",
+      105500,
+      8
+    ],
+    [
+      "Sara Nair",
+      "Marketing",
+      85500,
+      0
+    ],
+    [
+      "Kabir Kulkarni",
+      "Sales",
+      44500,
+      9
+    ],
+    [
+      "Zoya Patel",
+      "HR",
+      88000,
+      14
+    ],
+    [
+      "Neel Khan",
+      "Marketing",
+      43000,
+      0
+    ],
+    [
+      "Karan Nair",
+      "HR",
+      125500,
+      11
+    ],
+    [
+      "Vikram Mehta",
+      "Sales",
+      97000,
+      0
+    ],
+    [
+      "Aarav Reddy",
+      "Sales",
+      40000,
+      14
+    ],
+    [
+      "Tara Gupta",
+      "Engineering",
+      34500,
+      14
+    ],
+    [
+      "Arjun Kulkarni",
+      "Engineering",
+      145500,
+      15
+    ],
+    [
+      "Pooja Shah",
+      "Marketing",
+      48000,
+      11
+    ],
+    [
+      "Arjun Bose",
+      "Marketing",
+      107500,
+      12
+    ],
+    [
+      "Neel Reddy",
+      "Marketing",
+      149000,
+      15
+    ],
+    [
+      "Neel Das",
+      "HR",
+      41000,
+      1
+    ],
+    [
+      "Diya Iyer",
+      "Marketing",
+      124000,
+      3
+    ]
+  ],
+  "inventory": {
+    "Classic Headphones": 59,
+    "Eco Speaker": 71,
+    "Lite Webcam": 72,
+    "Mini Charger": 119,
+    "Pro Keyboard": 32,
+    "Prime Comic": 69,
+    "Nova Biography": 27,
+    "Eco Workbook": 64,
+    "Prime Atlas": 106,
+    "Nova Cookbook": 49,
+    "Classic Scarf": 53,
+    "Classic Jeans": 45,
+    "Eco Hoodie": 40,
+    "Eco Jacket": 29,
+    "Mini Cap": 21,
+    "Smart Vase": 108,
+    "Ultra Kettle": 5,
+    "Ultra Mug": 51,
+    "Pro Vase": 51,
+    "Mini Kettle": 111,
+    "Zen Helmet": 72,
+    "Ultra Football": 22,
+    "Zen Bottle": 81,
+    "Prime Helmet": 5,
+    "Classic Yoga Mat": 115,
+    "Eco Kite": 1,
+    "Zen Doll": 84,
+    "Lite Robot": 76,
+    "Smart Puzzle": 118,
+    "Ultra Blocks": 98
+  }
+}

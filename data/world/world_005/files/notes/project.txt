@@ -1,0 +1,5 @@
+Internal project memo
+
+Project codename: Comet.
+Approved budget: 680000 INR.
+Owner: Karan Khan.

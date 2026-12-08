@@ -1,0 +1,235 @@
+{
+  "seed": 42015,
+  "promo": {
+    "category": "Books",
+    "discount": 15
+  },
+  "project": {
+    "codename": "Falcon",
+    "budget": 735000
+  },
+  "shipping": {
+    "Delhi": 40,
+    "Jaipur": 50,
+    "Bengaluru": 80,
+    "Pune": 40
+  },
+  "gst": {
+    "category": "Home",
+    "rate": 5
+  },
+  "employees": [
+    [
+      "Vikram Khan",
+      "Sales",
+      95500,
+      9
+    ],
+    [
+      "Karan Sharma",
+      "Sales",
+      99500,
+      12
+    ],
+    [
+      "Diya Patel",
+      "HR",
+      133000,
+      3
+    ],
+    [
+      "Karan Joshi",
+      "Finance",
+      108500,
+      15
+    ],
+    [
+      "Meera Iyer",
+      "HR",
+      122500,
+      3
+    ],
+    [
+      "Meera Reddy",
+      "Engineering",
+      92500,
+      6
+    ],
+    [
+      "Nisha Bose",
+      "HR",
+      59000,
+      14
+    ],
+    [
+      "Arjun Das",
+      "Marketing",
+      91500,
+      0
+    ],
+    [
+      "Sara Singh",
+      "Engineering",
+      85000,
+      5
+    ],
+    [
+      "Dev Reddy",
+      "Marketing",
+      74000,
+      10
+    ],
+    [
+      "Anaya Singh",
+      "Marketing",
+      143500,
+      11
+    ],
+    [
+      "Yash Sharma",
+      "Sales",
+      126000,
+      4
+    ],
+    [
+      "Vikram Singh",
+      "Sales",
+      55000,
+      8
+    ],
+    [
+      "Meera Singh",
+      "Sales",
+      109500,
+      13
+    ],
+    [
+      "Kabir Reddy",
+      "Finance",
+      55000,
+      13
+    ],
+    [
+      "Dev Patel",
+      "Finance",
+      145000,
+      9
+    ],
+    [
+      "Zoya Kulkarni",
+      "Engineering",
+      81000,
+      10
+    ],
+    [
+      "Aarav Mehta",
+      "HR",
+      112500,
+      10
+    ],
+    [
+      "Arjun Singh",
+      "Marketing",
+      73000,
+      10
+    ],
+    [
+      "Tara Rao",
+      "HR",
+      70500,
+      8
+    ],
+    [
+      "Diya Shah",
+      "Finance",
+      92500,
+      10
+    ],
+    [
+      "Riya Rao",
+      "Sales",
+      101500,
+      1
+    ],
+    [
+      "Kabir Kulkarni",
+      "Engineering",
+      127000,
+      13
+    ],
+    [
+      "Anaya Patel",
+      "Engineering",
+      48500,
+      15
+    ],
+    [
+      "Zoya Nair",
+      "Engineering",
+      60000,
+      7
+    ],
+    [
+      "Tara Nair",
+      "Engineering",
+      126500,
+      2
+    ],
+    [
+      "Anaya Nair",
+      "Sales",
+      123500,
+      15
+    ],
+    [
+      "Tara Das",
+      "HR",
+      72500,
+      0
+    ],
+    [
+      "Isha Bose",
+      "HR",
+      67000,
+      4
+    ],
+    [
+      "Pooja Rao",
+      "HR",
+      124500,
+      6
+    ]
+  ],
+  "inventory": {
+    "Lite Headphones": 11,
+    "Ultra Speaker": 119,
+    "Ultra Headphones": 48,
+    "Nova Speaker": 91,
+    "Eco Webcam": 117,
+    "Pro Biography": 58,
+    "Classic Workbook": 102,
+    "Zen Cookbook": 65,
+    "Smart Novel": 1,
+    "Pro Novel": 97,
+    "Pro Jeans": 46,
+    "Nova Jacket": 117,
+    "Lite Hoodie": 45,
+    "Prime T-Shirt": 54,
+    "Nova Scarf": 9,
+    "Lite Cushion": 78,
+    "Pro Lamp": 35,
+    "Zen Cushion": 11,
+    "Zen Clock": 63,
+    "Prime Mug": 36,
+    "Ultra Bottle": 33,
+    "Classic Football": 47,
+    "Eco Football": 2,
+    "Lite Football": 49,
+    "Nova Helmet": 47,
+    "Zen Kite": 94,
+    "Zen Doll": 20,
+    "Classic Yo-Yo": 40,
+    "Lite Yo-Yo": 49,
+    "Pro Puzzle": 26
+  }
+}

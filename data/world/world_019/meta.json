@@ -1,0 +1,235 @@
+{
+  "seed": 42019,
+  "promo": {
+    "category": "Toys",
+    "discount": 10
+  },
+  "project": {
+    "codename": "Tundra",
+    "budget": 465000
+  },
+  "shipping": {
+    "Chennai": 50,
+    "Delhi": 80,
+    "Bengaluru": 50,
+    "Kolkata": 80
+  },
+  "gst": {
+    "category": "Sports",
+    "rate": 5
+  },
+  "employees": [
+    [
+      "Vikram Shah",
+      "Sales",
+      116500,
+      0
+    ],
+    [
+      "Kabir Singh",
+      "HR",
+      143000,
+      3
+    ],
+    [
+      "Nisha Singh",
+      "Engineering",
+      114000,
+      9
+    ],
+    [
+      "Nisha Khan",
+      "HR",
+      48500,
+      6
+    ],
+    [
+      "Tara Rao",
+      "HR",
+      87500,
+      3
+    ],
+    [
+      "Aarav Iyer",
+      "Finance",
+      59500,
+      6
+    ],
+    [
+      "Anaya Reddy",
+      "Marketing",
+      50500,
+      14
+    ],
+    [
+      "Yash Joshi",
+      "Engineering",
+      71000,
+      15
+    ],
+    [
+      "Karan Das",
+      "HR",
+      103000,
+      4
+    ],
+    [
+      "Dev Shah",
+      "Engineering",
+      137500,
+      10
+    ],
+    [
+      "Nisha Reddy",
+      "Sales",
+      51500,
+      14
+    ],
+    [
+      "Isha Kulkarni",
+      "HR",
+      47000,
+      13
+    ],
+    [
+      "Arjun Patel",
+      "HR",
+      135500,
+      14
+    ],
+    [
+      "Zoya Shah",
+      "Marketing",
+      68500,
+      12
+    ],
+    [
+      "Zoya Khan",
+      "HR",
+      51500,
+      13
+    ],
+    [
+      "Zoya Iyer",
+      "HR",
+      134500,
+      8
+    ],
+    [
+      "Vikram Reddy",
+      "Engineering",
+      86000,
+      2
+    ],
+    [
+      "Dev Patel",
+      "Engineering",
+      43000,
+      5
+    ],
+    [
+      "Aarav Sharma",
+      "Finance",
+      139000,
+      13
+    ],
+    [
+      "Isha Rao",
+      "Engineering",
+      50000,
+      8
+    ],
+    [
+      "Aarav Reddy",
+      "HR",
+      127500,
+      7
+    ],
+    [
+      "Rohan Gupta",
+      "Finance",
+      75000,
+      7
+    ],
+    [
+      "Sara Joshi",
+      "Finance",
+      50500,
+      12
+    ],
+    [
+      "Karan Shah",
+      "Sales",
+      45500,
+      1
+    ],
+    [
+      "Kabir Das",
+      "HR",
+      63000,
+      8
+    ],
+    [
+      "Neel Singh",
+      "Sales",
+      117000,
+      2
+    ],
+    [
+      "Sara Nair",
+      "HR",
+      52500,
+      3
+    ],
+    [
+      "Meera Joshi",
+      "Engineering",
+      115000,
+      6
+    ],
+    [
+      "Kabir Nair",
+      "HR",
+      75500,
+      5
+    ],
+    [
+      "Anaya Patel",
+      "Marketing",
+      32000,
+      5
+    ]
+  ],
+  "inventory": {
+    "Classic Mouse": 4,
+    "Nova Charger": 87,
+    "Nova Headphones": 77,
+    "Eco Mouse": 112,
+    "Prime Webcam": 17,
+    "Zen Workbook": 20,
+    "Eco Cookbook": 14,
+    "Smart Novel": 78,
+    "Eco Biography": 3,
+    "Mini Cookbook": 83,
+    "Lite Cap": 18,
+    "Lite Scarf": 7,
+    "Pro Hoodie": 90,
+    "Ultra Jeans": 96,
+    "Ultra Hoodie": 66,
+    "Mini Lamp": 58,
+    "Pro Cushion": 51,
+    "Ultra Clock": 79,
+    "Prime Clock": 27,
+    "Smart Clock": 57,
+    "Mini Bottle": 90,
+    "Ultra Helmet": 102,
+    "Zen Bottle": 65,
+    "Pro Dumbbell": 90,
+    "Pro Football": 85,
+    "Nova Blocks": 93,
+    "Classic Blocks": 24,
+    "Smart Doll": 28,
+    "Pro Puzzle": 25,
+    "Prime Doll": 0
+  }
+}

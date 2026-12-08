@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AgentForge: form submission vs. build check</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; color: #1d2330; line-height: 1.45; margin: 0; }
+  h1 { font-size: 20pt; margin: 0 0 2pt; letter-spacing: -0.2pt; }
+  h2 { font-size: 13pt; margin: 18pt 0 6pt; padding-bottom: 3pt; border-bottom: 1.5px solid #d5dae3; break-after: avoid; }
+  .sub { color: #5b6475; margin: 0 0 12pt; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 6pt; font-size: 9.5pt; }
+  th, td { text-align: left; vertical-align: top; padding: 5pt 6pt; border-bottom: 1px solid #e3e7ee; }
+  th { background: #f2f4f8; font-weight: 600; }
+  tr { break-inside: avoid; }
+  td.k { width: 26%; font-weight: 600; }
+  code { font-family: Consolas, monospace; font-size: 8.8pt; background: #f2f4f8; padding: 0 3pt; border-radius: 3px; }
+  pre { font-family: Consolas, monospace; font-size: 8.6pt; background: #f5f6f9; border: 1px solid #e3e7ee; padding: 7pt 9pt; border-radius: 4px; white-space: pre-wrap; margin: 4pt 0; }
+  .tag { display: inline-block; font-size: 8pt; font-weight: 700; padding: 1pt 6pt; border-radius: 9pt; white-space: nowrap; }
+  .ok   { background: #dcf3e4; color: #13633a; }
+  .built{ background: #e2ebfb; color: #1f4b99; }
+  .part { background: #fdf0d5; color: #8a5a00; }
+  .no   { background: #fbe0e0; color: #9b1c1c; }
+  .legend span { margin-right: 10pt; }
+  .summary { display: flex; gap: 8pt; margin: 8pt 0 4pt; }
+  .card { flex: 1; border: 1px solid #e3e7ee; border-radius: 6px; padding: 7pt 9pt; }
+  .card b { font-size: 16pt; display: block; }
+  .card span { color: #5b6475; font-size: 9pt; }
+  .note { background: #f7f8fb; border-left: 3px solid #9aa6bd; padding: 6pt 9pt; margin: 6pt 0; }
+  ul { margin: 3pt 0 3pt 16pt; padding: 0; }
+  li { margin: 2pt 0; }
+</style>
+</head>
+<body>
+
+<h1>AgentForge: form submission vs. build check</h1>
+<p class="sub">Microproject: Advanced GenAI (Agentic AI) · ISA-A · checked 2 December 2026 on the local machine (RTX 5050 Laptop, 8 GB)</p>
+
+<div class="summary">
+  <div class="card"><b>10</b><span>verified: ran and checked here</span></div>
+  <div class="card"><b>14</b><span>built, but not run on real models yet</span></div>
+  <div class="card"><b>4</b><span>partial or different from the form</span></div>
+  <div class="card"><b>3</b><span>blocked, or in the form but not used</span></div>
+</div>
+<p class="legend">
+  <span><span class="tag ok">VERIFIED</span> ran here</span>
+  <span><span class="tag built">BUILT</span> code written; needs Ollama / bitsandbytes / a model download to run</span>
+  <span><span class="tag part">PARTIAL</span> works, but differs from the form text</span>
+  <span><span class="tag no">NOT USED</span> named in the form, not in the code</span>
+</p>
+
+<div class="note"><b>Bottom line:</b> All the code for every stage in the form is written. The offline parts all pass:
+task generation, the tools, the guardrails, the LangGraph loop, verification, data filtering, loss masking and the demo UI.
+The stages that need the real models (teacher rollouts, QLoRA training, evaluation) have <b>not been run yet</b>.
+Two of the three setup problems are fixed. Ollama is the only one left (section 4).</div>
+
+<h2>1. What you submitted in the form</h2>
+<p class="sub" style="margin:0 0 4pt">Copied from the text you pasted. If you edited anything in the form itself, check those fields against this.</p>
+<table>
+<tr><td class="k">Full name / PRN / Section</td><td>Kashyap · ADT25SOCM0004 · ISA-A</td></tr>
+<tr><td class="k">Title</td><td>AgentForge: Improving Small Open-Weight Tool-Calling Agents via Trajectory Distillation and QLoRA</td></tr>
+<tr><td class="k">Primary domain</td><td>Planning, Reasoning and Memory in LLM Agents</td></tr>
+<tr><td class="k">Abstract (summary)</td><td>Teacher agent (Qwen2.5-7B) solves auto-generated multi-step tasks with a Python sandbox, calculator, SQLite and file reader in a plan/act/observe/reflect loop. Trajectories are auto-verified, and only clean successes are kept (rejection sampling) to QLoRA-fine-tune a student (Qwen2.5-1.5B/3B). Expected: gains in success rate, tool-call accuracy and latency over the base student, plus a reusable pipeline and a demo.</td></tr>
+<tr><td class="k">Models (ticked)</td><td>Qwen 2.5 / Qwen 3; Llama 3.x</td></tr>
+<tr><td class="k">Exact models</td><td>Teacher: Qwen2.5-7B-Instruct (4-bit GGUF) via Ollama · Student: Qwen2.5-1.5B / 3B-Instruct (HF), QLoRA 4-bit, PEFT + TRL · Comparison: Llama-3.2-3B-Instruct</td></tr>
+<tr><td class="k">Compute (ticked)</td><td>Local machine via Ollama / llama.cpp / LM Studio; Free Google Colab / Kaggle</td></tr>
+<tr><td class="k">Agentic components (ticked)</td><td>Tool / function calling · Planning / task decomposition · Memory (short-term / long-term) · Guardrails / safety checks · Evaluation / benchmarking</td></tr>
+<tr><td class="k">Workflow &amp; tools</td><td>LangGraph loop: plan → select tool → act → observe → reflect → final answer. Tools: Python sandbox, calculator, SQLite, file search/reader. Stages: task generation (~300 tasks), teacher rollouts, verification and filtering, QLoRA, re-evaluation and error analysis. Short-term memory of observations and errors; a guardrail node validates tool-call format and blocks unsafe code.</td></tr>
+<tr><td class="k">Frameworks / data</td><td>LangGraph (or smolagents), Ollama, Transformers, PEFT, TRL, bitsandbytes (optionally Unsloth), SQLite, W&amp;B / MLflow, Streamlit · Datasets: self-generated (~300), GSM8K subset, BFCL subset</td></tr>
+<tr><td class="k">Evaluation plan</td><td>Base student vs fine-tuned student vs teacher on held-out tasks + BFCL + GSM8K. Metrics: success rate, tool-call accuracy, avg steps, latency, failure modes. Ablations: data size 100/300/600, with/without reflection, filtered/unfiltered. Optional: Llama-3.2-3B as a second student.</td></tr>
+<tr><td class="k">Feasibility / remarks</td><td>3 · Everything open-weight on a local 8 GB GPU (4-bit) with Colab/Kaggle as backup; no paid APIs.</td></tr>
+</table>
+
+<h2>2. Claim-by-claim check</h2>
+<table>
+<tr><th style="width:30%">Form claim</th><th style="width:12%">Status</th><th>Where it is / what is missing</th></tr>
+
+<tr><td colspan="3" style="background:#fafbfd;font-weight:600">Pipeline</td></tr>
+<tr><td>Automatic task generation (~300 multi-step tasks)</td><td><span class="tag part">PARTIAL</span></td><td>Ran: <b>1,000 tasks</b> (800 train / 200 test) over 25 generated "worlds", 11 templates, gold answers computed in code. <code>agentforge/tasks/</code>. More than the form says, because the 600-trajectory ablation needs more than 300 tasks. Test tasks use different worlds than train tasks.</td></tr>
+<tr><td>Teacher rollouts</td><td><span class="tag built">BUILT</span></td><td><code>agentforge/rollout.py</code> (resumable, multiple samples per task). Not run: Ollama is not installed.</td></tr>
+<tr><td>Automatic verification + filtering (final answer + valid tool-call JSON)</td><td><span class="tag ok">VERIFIED</span></td><td><code>verify.py</code>, <code>data.py</code>. Filters: strict / correct_only / unfiltered. Covered by tests.</td></tr>
+<tr><td>QLoRA fine-tuning of the student on successful trajectories</td><td><span class="tag ok">VERIFIED</span></td><td><code>train.py</code>. Loss on assistant turns only; the masking was checked on the Qwen2.5 and Llama-3.2 chat templates. A short 4-bit QLoRA run on the GPU finished and saved an adapter, which then loaded for inference. The real training run on teacher data hasn't happened yet.</td></tr>
+<tr><td>Re-evaluation and error analysis</td><td><span class="tag built">BUILT</span></td><td><code>evaluate.py</code>: run + compare (markdown table) + failure-mode breakdown and per-template success.</td></tr>
+
+<tr><td colspan="3" style="background:#fafbfd;font-weight:600">Agent and agentic components</td></tr>
+<tr><td>LangGraph state machine: plan → select tool → act → observe → reflect → final</td><td><span class="tag ok">VERIFIED</span></td><td><code>agent.py</code>. A test checks the exact event order, including the reflection after a failed tool call and the step limit.</td></tr>
+<tr><td>Tool / function calling: Python sandbox, calculator, SQLite, file search/reader</td><td><span class="tag ok">VERIFIED</span></td><td><code>tools.py</code>: 5 tools (file search and file read are separate). SQLite opens read-only. The Python sandbox is a subprocess with a timeout and static checks. It is a restricted sandbox, not a security boundary; say so in the report.</td></tr>
+<tr><td>Planning / task decomposition</td><td><span class="tag ok">VERIFIED</span></td><td>Plan node produces <code>{"plan": [...]}</code>; can be switched off (<code>--no-plan</code>).</td></tr>
+<tr><td>Short-term memory (observations and past tool errors)</td><td><span class="tag ok">VERIFIED</span></td><td><code>memory.py</code> <code>ShortTermMemory</code>; its error list is fed into the reflection prompt.</td></tr>
+<tr><td>Long-term memory (ticked)</td><td><span class="tag built">BUILT</span></td><td><code>LongTermMemory</code>: lessons from failed episodes, retrieved for similar tasks. Off by default (it would contaminate distillation data). Enabled with <code>evaluate run --ltm</code>. No automated test yet.</td></tr>
+<tr><td>Guardrail node: tool-call format + blocks unsafe code</td><td><span class="tag part">PARTIAL</span></td><td>Checks are done and tested (blocks <code>import os</code>, <code>eval</code>, <code>open</code>, private names, non-SELECT SQL, paths outside the folder). They run <i>inside</i> the act node, not as a separate LangGraph node. That is fine functionally; if the diagram in your report shows a separate node, say it is a step within "act".</td></tr>
+<tr><td>Evaluation / benchmarking</td><td><span class="tag built">BUILT</span></td><td>See section 3.</td></tr>
+
+<tr><td colspan="3" style="background:#fafbfd;font-weight:600">Models and compute</td></tr>
+<tr><td>Teacher Qwen2.5-7B-Instruct 4-bit GGUF via Ollama</td><td><span class="tag built">BUILT</span></td><td>Config <code>models.teacher</code> = <code>qwen2.5:7b-instruct</code> (Ollama's default is 4-bit Q4_K_M). Also <code>teacher_hf</code> (same model through HF 4-bit) for fair latency comparisons.</td></tr>
+<tr><td>Student Qwen2.5-1.5B / 3B (HF), QLoRA 4-bit</td><td><span class="tag built">BUILT</span></td><td>Default student is 1.5B; use 3B with <code>--base-model Qwen/Qwen2.5-3B-Instruct</code>.</td></tr>
+<tr><td>Comparison model Llama-3.2-3B-Instruct</td><td><span class="tag built">BUILT</span></td><td>Config <code>models.llama_base</code>. The model is gated: accept the licence on Hugging Face first.</td></tr>
+<tr><td>Local machine via Ollama</td><td><span class="tag no">BLOCKED</span></td><td>Ollama is not installed on this PC yet. The GPU is fine: RTX 5050, 8 GB, CUDA 12.8 works with torch.</td></tr>
+<tr><td>Free Colab / Kaggle backup</td><td><span class="tag part">PARTIAL</span></td><td>The README explains how. There is no ready-made notebook.</td></tr>
+
+<tr><td colspan="3" style="background:#fafbfd;font-weight:600">Frameworks and libraries</td></tr>
+<tr><td>LangGraph, Transformers, PEFT, SQLite, Streamlit</td><td><span class="tag ok">VERIFIED</span></td><td>All used. The Streamlit demo started and rendered a held-out task.</td></tr>
+<tr><td>bitsandbytes</td><td><span class="tag ok">VERIFIED</span></td><td>0.50.2 installed; 4-bit loading and QLoRA work on the RTX 5050.</td></tr><tr><td>Ollama</td><td><span class="tag built">BUILT</span></td><td>Used in code; not installed yet.</td></tr>
+<tr><td>TRL</td><td><span class="tag no">NOT USED</span></td><td>Training uses Hugging Face <code>Trainer</code> with custom assistant-only masking, which is more reliable for multi-turn agent data. Either keep the form as is and say "HF Trainer (TRL-style SFT)" in the report, or remove TRL.</td></tr>
+<tr><td>smolagents, Unsloth</td><td><span class="tag no">NOT USED</span></td><td>Both were "or/optionally" in the form, so this is fine.</td></tr>
+<tr><td>W&amp;B / MLflow</td><td><span class="tag part">PARTIAL</span></td><td>Supported through <code>train.report_to</code> in the config, set to <code>none</code> by default. Install one and set it if you want tracking. Results are always saved as JSON.</td></tr>
+
+<tr><td colspan="3" style="background:#fafbfd;font-weight:600">Evaluation plan</td></tr>
+<tr><td>Held-out task set</td><td><span class="tag ok">VERIFIED</span></td><td>200 test tasks on 5 unseen worlds. The scoring path was run end-to-end with a small model (section 3).</td></tr>
+<tr><td>GSM8K subset</td><td><span class="tag built">BUILT</span></td><td><code>benchmarks.gsm8k_tasks</code>; downloads <code>openai/gsm8k</code> on first use. Not run yet.</td></tr>
+<tr><td>BFCL subset</td><td><span class="tag built">BUILT</span></td><td><code>benchmarks.py</code>: "simple" category, AST-style argument matching. <b>Not tested against the real BFCL files yet.</b> If the file names changed (v3 → v4), edit <code>eval.bfcl_*</code> in the config.</td></tr>
+<tr><td>Metrics: success, tool-call accuracy, avg steps, latency, failure modes</td><td><span class="tag ok">VERIFIED</span></td><td>All computed in <code>evaluate.summarize</code>. Tool-call accuracy has two parts: validity (passed the guardrail) and success (also ran without error).</td></tr>
+<tr><td>Ablation: data size 100 / 300 / 600</td><td><span class="tag built">BUILT</span></td><td><code>data.py</code> writes nested subsets. 600 only appears if the teacher produces at least 600 clean trajectories; use <code>--samples 2</code> if it falls short.</td></tr>
+<tr><td>Ablation: with vs without reflection</td><td><span class="tag built">BUILT</span></td><td><code>--no-reflection</code> on rollout and evaluate.</td></tr>
+<tr><td>Ablation: filtered vs unfiltered</td><td><span class="tag built">BUILT</span></td><td><code>data --filter unfiltered</code>.</td></tr>
+<tr><td>Optional: Llama-3.2-3B as a second student</td><td><span class="tag built">BUILT</span></td><td><code>train --base-model meta-llama/Llama-3.2-3B-Instruct</code>.</td></tr>
+</table>
+
+<h2>3. What was actually run</h2>
+<table>
+<tr><th style="width:30%">Check</th><th style="width:12%">Result</th><th>Details</th></tr>
+<tr><td>Offline test suite (<code>pytest</code>)</td><td><span class="tag ok">8 / 8 PASS</span></td><td>Worlds and task coverage, all 5 tools, read-only SQL, guardrails (unsafe Python/SQL/paths), answer checker, full agent loop with reflection, step limit, data filters.</td></tr>
+<tr><td>Task generation</td><td><span class="tag ok">PASS</span></td><td>25 worlds; 800 train / 200 test tasks in <code>data/tasks/</code>. Template mix (train): month_orders_city 145, prime_per_customer 126, top_customer_city 95, city_revenue 83, stock_value 77, dept_above_avg_order 76, dept_median_salary 73, shipping_total 65, and 20 each for category_avg_price, discount_revenue, gst_on_top_product.</td></tr>
+<tr><td>Loss masking on real chat templates</td><td><span class="tag ok">PASS</span></td><td>Only assistant turns plus their end token are supervised, for both Qwen2.5 (<code>&lt;|im_end|&gt;</code>) and Llama-3.2 (<code>&lt;|eot_id|&gt;</code>).</td></tr>
+<tr><td>Real model through the agent (GPU)</td><td><span class="tag ok">PIPELINE OK</span></td><td>Qwen2.5-0.5B-Instruct (cached locally, stand-in for the student) on held-out task <i>category with most units sold, then average price</i> (gold 108.36), on <code>cuda:0</code>, 14 s of model time. Events: plan, invalid call (missing "tool" key, caught by the guardrail), reflection, then a final answer <b>without using any tool</b>. The verifier scored it <i>wrong / answered_without_tools</i>. So the full loop, guardrail, reflection and verifier work on a real model, and this tiny model shows the weakness the project targets. The 1.5B student and the 7B teacher have not been run yet.</td></tr>
+<tr><td>Streamlit demo</td><td><span class="tag ok">PASS</span></td><td>Server started and the page rendered a held-out task with its hidden gold answer. Running the agent from the UI needs a model backend (Ollama or HF).</td></tr>
+<tr><td>Short QLoRA run (0.5B, 8 conversations, 3 steps)</td><td><span class="tag ok">PASS</span></td><td>4-bit NF4 + LoRA on the GPU: 8.8M trainable parameters, loss 0.80, 56 s. The adapter saved, then loaded in 4-bit through <code>HFLLM</code> and generated text.</td></tr><tr><td>Teacher rollouts / full training / full evaluation</td><td><span class="tag no">NOT RUN</span></td><td>Only Ollama is still missing (section 4).</td></tr>
+</table>
+
+<h2>4. Fix these before the real run</h2>
+<table>
+<tr><th style="width:30%">Problem</th><th>Fix</th></tr>
+<tr><td>Ollama not installed (teacher can't run)</td><td>Install from ollama.com, then <code>ollama pull qwen2.5:7b-instruct</code> (≈4.7 GB).</td></tr>
+<tr><td><s><code>bitsandbytes</code> not installed</s></td><td><b>Fixed 2 Dec:</b> installed 0.50.2.</td></tr>
+<tr><td><s>torchvision 0.29.1 didn't match torch 2.11</s></td><td><b>Fixed 2 Dec:</b> torchvision uninstalled (nothing depended on it); transformers now imports normally. Also fixed in <code>train.py</code>: transformers 5 renamed <code>warmup_ratio</code>.</td></tr>
+<tr><td>Llama-3.2-3B is gated</td><td>Accept the licence on its Hugging Face page, then run <code>huggingface-cli login</code>.</td></tr>
+<tr><td>GPU memory: Ollama and training share 8 GB</td><td>Run them one after the other. <code>ollama stop qwen2.5:7b-instruct</code> before training.</td></tr>
+</table>
+
+<h2>5. Where the build differs from the form text</h2>
+<ul>
+<li><b>Task count:</b> the form says ~300 tasks; the build makes 1,000 (800 train / 200 test). With ~300 tasks the 600-trajectory ablation is impossible. If the form can still be edited, change it to "~1,000 procedurally generated tasks with code-computed answers".</li>
+<li><b>TRL:</b> blocked, or in the form but not used. Training uses HF <code>Trainer</code> + PEFT.</li>
+<li><b>Guardrail "node":</b> implemented as a step inside the act node, not a separate graph node.</li>
+<li><b>Latency comparison:</b> comparing the Ollama teacher (llama.cpp) against HF students is not fair. Use <code>teacher_hf</code> for the latency column and keep the Ollama teacher for data generation.</li>
+<li><b>Domain:</b> "Planning, Reasoning and Memory" works. If the form had a "Tool use / function calling" or "fine-tuning agents" domain, that would fit the core contribution more closely.</li>
+<li><b>Feasibility:</b> 3 is still honest. The real rollout run is several hours of GPU time (about 800 tasks × ~20–30 s each); plan for an overnight run.</li>
+</ul>
+
+<h2>6. Commands, in order, once the fixes are done</h2>
+<pre>python -m pytest -q
+python -m agentforge.rollout --model teacher --limit 20      # dry run: check teacher success rate first
+python -m agentforge.rollout --model teacher                 # full run, resumable
+python -m agentforge.data --traj data/trajectories/teacher_train.jsonl --filter strict
+python -m agentforge.train --data data/sft/teacher_train-strict-all.jsonl --out runs/qwen2.5-1.5b-strict-all
+python -m agentforge.evaluate run --model student_base --bench tasks gsm8k bfcl
+python -m agentforge.evaluate run --model student_ft   --bench tasks gsm8k bfcl
+python -m agentforge.evaluate run --model teacher_hf   --bench tasks gsm8k
+python -m agentforge.evaluate compare
+streamlit run app/streamlit_app.py</pre>
+
+</body>
+</html>

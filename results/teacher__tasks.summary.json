@@ -1,0 +1,30 @@
+{
+  "n": 15,
+  "success_rate": 0.6,
+  "tool_call_validity": 0.9206,
+  "tool_call_success": 0.746,
+  "avg_steps": 5.07,
+  "avg_latency_s": 34.38,
+  "avg_completion_tokens": 677.3,
+  "failure_modes": {
+    "success": 9,
+    "wrong_answer": 5,
+    "tool_error_loop": 1
+  },
+  "success_by_template": {
+    "category_avg_price_top_units": 1.0,
+    "city_revenue": 1.0,
+    "dept_above_avg_order": 1.0,
+    "dept_median_salary": 1.0,
+    "discount_revenue": 0.0,
+    "gst_on_top_product": 1.0,
+    "month_orders_city": 1.0,
+    "prime_per_customer": 0.5,
+    "shipping_total": 0.0,
+    "stock_value": 0.0,
+    "top_customer_city": 1.0
+  },
+  "model": "qwen2.5:7b-instruct",
+  "tag": "teacher",
+  "bench": "tasks"
+}

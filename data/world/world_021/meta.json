@@ -1,0 +1,235 @@
+{
+  "seed": 42021,
+  "promo": {
+    "category": "Electronics",
+    "discount": 25
+  },
+  "project": {
+    "codename": "Granite",
+    "budget": 305000
+  },
+  "shipping": {
+    "Hyderabad": 75,
+    "Pune": 50,
+    "Mumbai": 60,
+    "Delhi": 75
+  },
+  "gst": {
+    "category": "Books",
+    "rate": 28
+  },
+  "employees": [
+    [
+      "Meera Khan",
+      "Finance",
+      36500,
+      15
+    ],
+    [
+      "Aditya Nair",
+      "HR",
+      60500,
+      2
+    ],
+    [
+      "Sara Iyer",
+      "Engineering",
+      109500,
+      12
+    ],
+    [
+      "Kabir Singh",
+      "Finance",
+      131000,
+      9
+    ],
+    [
+      "Diya Singh",
+      "Engineering",
+      38500,
+      1
+    ],
+    [
+      "Sara Khan",
+      "Finance",
+      118000,
+      5
+    ],
+    [
+      "Diya Nair",
+      "HR",
+      68000,
+      4
+    ],
+    [
+      "Diya Shah",
+      "Sales",
+      75000,
+      0
+    ],
+    [
+      "Karan Das",
+      "Finance",
+      136000,
+      13
+    ],
+    [
+      "Zoya Sharma",
+      "Engineering",
+      138000,
+      8
+    ],
+    [
+      "Anaya Joshi",
+      "Marketing",
+      42000,
+      6
+    ],
+    [
+      "Vikram Bose",
+      "HR",
+      94500,
+      6
+    ],
+    [
+      "Yash Bose",
+      "Sales",
+      116000,
+      14
+    ],
+    [
+      "Kabir Patel",
+      "Sales",
+      53000,
+      3
+    ],
+    [
+      "Arjun Sharma",
+      "Finance",
+      108000,
+      7
+    ],
+    [
+      "Dev Bose",
+      "Finance",
+      135500,
+      3
+    ],
+    [
+      "Meera Iyer",
+      "Finance",
+      85500,
+      11
+    ],
+    [
+      "Aditya Shah",
+      "Marketing",
+      84500,
+      11
+    ],
+    [
+      "Yash Kulkarni",
+      "Engineering",
+      128000,
+      7
+    ],
+    [
+      "Arjun Khan",
+      "Engineering",
+      76500,
+      10
+    ],
+    [
+      "Neel Reddy",
+      "Finance",
+      138500,
+      6
+    ],
+    [
+      "Aditya Das",
+      "Sales",
+      44500,
+      0
+    ],
+    [
+      "Pooja Rao",
+      "Engineering",
+      102000,
+      10
+    ],
+    [
+      "Kabir Gupta",
+      "Finance",
+      41000,
+      13
+    ],
+    [
+      "Neel Mehta",
+      "HR",
+      51000,
+      12
+    ],
+    [
+      "Aditya Iyer",
+      "Finance",
+      124000,
+      6
+    ],
+    [
+      "Aarav Das",
+      "Finance",
+      40000,
+      4
+    ],
+    [
+      "Aarav Singh",
+      "Sales",
+      103500,
+      0
+    ],
+    [
+      "Yash Gupta",
+      "Marketing",
+      32500,
+      4
+    ],
+    [
+      "Neel Patel",
+      "Marketing",
+      134500,
+      2
+    ]
+  ],
+  "inventory": {
+    "Mini Speaker": 117,
+    "Classic Mouse": 29,
+    "Eco Charger": 118,
+    "Nova Charger": 38,
+    "Ultra Headphones": 32,
+    "Ultra Novel": 116,
+    "Classic Cookbook": 108,
+    "Prime Cookbook": 45,
+    "Prime Atlas": 106,
+    "Zen Biography": 110,
+    "Prime Jacket": 28,
+    "Nova T-Shirt": 96,
+    "Zen Jeans": 116,
+    "Zen Cap": 48,
+    "Nova Hoodie": 6,
+    "Pro Clock": 73,
+    "Lite Kettle": 9,
+    "Mini Clock": 74,
+    "Ultra Cushion": 29,
+    "Mini Kettle": 118,
+    "Mini Yoga Mat": 100,
+    "Classic Racket": 28,
+    "Prime Yoga Mat": 47,
+    "Mini Bottle": 82,
+    "Mini Football": 102,
+    "Smart Puzzle": 52,
+    "Prime Yo-Yo": 20,
+    "Eco Puzzle": 22,
+    "Ultra Blocks": 106,
+    "Eco Doll": 113
+  }
+}

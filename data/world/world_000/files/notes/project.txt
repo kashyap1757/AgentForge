@@ -1,0 +1,5 @@
+Internal project memo
+
+Project codename: Comet.
+Approved budget: 505000 INR.
+Owner: Neel Singh.

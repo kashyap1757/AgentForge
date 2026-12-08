@@ -1,0 +1,20 @@
+# Model checkpoints and training runs (large; retrain with the scripts)
+runs/
+*.safetensors
+*.bin
+*.pt
+
+# Logs
+logs/
+
+# Python / tooling caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Local editor / agent settings and secrets
+.claude/
+.env
+.env.*

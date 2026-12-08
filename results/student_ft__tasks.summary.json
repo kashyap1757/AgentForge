@@ -1,0 +1,25 @@
+{
+  "n": 6,
+  "success_rate": 0.1667,
+  "tool_call_validity": 0.7955,
+  "tool_call_success": 0.1364,
+  "avg_steps": 7.83,
+  "avg_latency_s": 95.93,
+  "avg_completion_tokens": 920.2,
+  "failure_modes": {
+    "success": 1,
+    "tool_error_loop": 2,
+    "wrong_answer": 3
+  },
+  "success_by_template": {
+    "category_avg_price_top_units": 0.0,
+    "dept_above_avg_order": 0.0,
+    "dept_median_salary": 0.0,
+    "discount_revenue": 0.0,
+    "month_orders_city": 1.0,
+    "top_customer_city": 0.0
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct+runs/qwen2.5-1.5b-mini",
+  "tag": "student_ft",
+  "bench": "tasks"
+}

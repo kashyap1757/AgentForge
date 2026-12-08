@@ -1,0 +1,6 @@
+Logistics notes
+
+Shipping fee per order to Kolkata is 60 INR.
+Shipping fee per order to Delhi is 80 INR.
+Shipping fee per order to Mumbai is 120 INR.
+Shipping fee per order to Chennai is 99 INR.

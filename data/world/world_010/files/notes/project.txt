@@ -1,0 +1,5 @@
+Internal project memo
+
+Project codename: Falcon.
+Approved budget: 935000 INR.
+Owner: Karan Patel.

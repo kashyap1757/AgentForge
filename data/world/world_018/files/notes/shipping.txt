@@ -1,0 +1,6 @@
+Logistics notes
+
+Shipping fee per order to Bengaluru is 80 INR.
+Shipping fee per order to Jaipur is 60 INR.
+Shipping fee per order to Chennai is 50 INR.
+Shipping fee per order to Delhi is 60 INR.

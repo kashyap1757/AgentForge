@@ -1,0 +1,6 @@
+Logistics notes
+
+Shipping fee per order to Mumbai is 40 INR.
+Shipping fee per order to Hyderabad is 80 INR.
+Shipping fee per order to Delhi is 120 INR.
+Shipping fee per order to Pune is 99 INR.

@@ -1,0 +1,6 @@
+Logistics notes
+
+Shipping fee per order to Delhi is 120 INR.
+Shipping fee per order to Jaipur is 120 INR.
+Shipping fee per order to Hyderabad is 75 INR.
+Shipping fee per order to Chennai is 120 INR.

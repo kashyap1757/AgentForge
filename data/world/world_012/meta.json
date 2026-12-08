@@ -1,0 +1,235 @@
+{
+  "seed": 42012,
+  "promo": {
+    "category": "Books",
+    "discount": 30
+  },
+  "project": {
+    "codename": "Lotus",
+    "budget": 735000
+  },
+  "shipping": {
+    "Bengaluru": 40,
+    "Pune": 99,
+    "Delhi": 80,
+    "Kolkata": 50
+  },
+  "gst": {
+    "category": "Home",
+    "rate": 5
+  },
+  "employees": [
+    [
+      "Sara Reddy",
+      "Marketing",
+      98000,
+      12
+    ],
+    [
+      "Yash Rao",
+      "Sales",
+      134500,
+      15
+    ],
+    [
+      "Vikram Gupta",
+      "Sales",
+      59500,
+      6
+    ],
+    [
+      "Isha Nair",
+      "Engineering",
+      114000,
+      3
+    ],
+    [
+      "Meera Rao",
+      "Engineering",
+      75500,
+      8
+    ],
+    [
+      "Zoya Singh",
+      "Marketing",
+      135500,
+      12
+    ],
+    [
+      "Dev Bose",
+      "HR",
+      33000,
+      8
+    ],
+    [
+      "Tara Singh",
+      "Marketing",
+      127000,
+      4
+    ],
+    [
+      "Anaya Rao",
+      "Engineering",
+      140000,
+      13
+    ],
+    [
+      "Vikram Bose",
+      "Marketing",
+      121500,
+      13
+    ],
+    [
+      "Meera Khan",
+      "Engineering",
+      49500,
+      2
+    ],
+    [
+      "Yash Mehta",
+      "Engineering",
+      130500,
+      3
+    ],
+    [
+      "Meera Sharma",
+      "Sales",
+      122000,
+      1
+    ],
+    [
+      "Aarav Sharma",
+      "Marketing",
+      113500,
+      0
+    ],
+    [
+      "Yash Nair",
+      "HR",
+      69000,
+      6
+    ],
+    [
+      "Kabir Kulkarni",
+      "Engineering",
+      71000,
+      3
+    ],
+    [
+      "Karan Das",
+      "Engineering",
+      106500,
+      2
+    ],
+    [
+      "Rohan Joshi",
+      "Sales",
+      39000,
+      9
+    ],
+    [
+      "Zoya Shah",
+      "Engineering",
+      49500,
+      6
+    ],
+    [
+      "Anaya Joshi",
+      "Engineering",
+      113000,
+      0
+    ],
+    [
+      "Kabir Khan",
+      "Engineering",
+      74000,
+      11
+    ],
+    [
+      "Dev Khan",
+      "HR",
+      106000,
+      8
+    ],
+    [
+      "Diya Reddy",
+      "Finance",
+      92000,
+      5
+    ],
+    [
+      "Anaya Iyer",
+      "Finance",
+      31000,
+      5
+    ],
+    [
+      "Aditya Iyer",
+      "Finance",
+      101500,
+      8
+    ],
+    [
+      "Neel Khan",
+      "HR",
+      77500,
+      1
+    ],
+    [
+      "Diya Joshi",
+      "Finance",
+      39500,
+      13
+    ],
+    [
+      "Aditya Bose",
+      "Engineering",
+      31500,
+      1
+    ],
+    [
+      "Arjun Shah",
+      "Marketing",
+      55500,
+      9
+    ],
+    [
+      "Isha Sharma",
+      "HR",
+      115500,
+      10
+    ]
+  ],
+  "inventory": {
+    "Nova Charger": 69,
+    "Mini Webcam": 28,
+    "Pro Keyboard": 36,
+    "Classic Headphones": 23,
+    "Zen Webcam": 120,
+    "Eco Novel": 89,
+    "Zen Biography": 111,
+    "Prime Comic": 4,
+    "Zen Comic": 26,
+    "Prime Workbook": 97,
+    "Smart Jacket": 16,
+    "Nova T-Shirt": 70,
+    "Mini Scarf": 72,
+    "Classic T-Shirt": 54,
+    "Eco T-Shirt": 102,
+    "Ultra Kettle": 40,
+    "Zen Clock": 32,
+    "Eco Vase": 35,
+    "Classic Mug": 95,
+    "Pro Kettle": 35,
+    "Pro Bottle": 28,
+    "Ultra Helmet": 62,
+    "Classic Football": 21,
+    "Pro Racket": 105,
+    "Mini Helmet": 58,
+    "Zen Kite": 66,
+    "Classic Puzzle": 10,
+    "Pro Puzzle": 34,
+    "Classic Kite": 30,
+    "Nova Doll": 24
+  }
+}

@@ -1,0 +1,21 @@
+# Core (agent, tools, data pipeline)
+langgraph>=0.2
+pyyaml
+requests
+datasets
+huggingface_hub
+
+# Student inference + QLoRA training
+# Install torch separately with the CUDA build for your GPU (RTX 50xx needs cu128+):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers>=4.45
+peft>=0.12
+accelerate
+bitsandbytes>=0.45.3
+
+# Demo, tracking, tests
+streamlit
+pandas
+pytest
+# wandb       # optional, set train.report_to: wandb
+# mlflow      # optional, set train.report_to: mlflow
