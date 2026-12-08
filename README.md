@@ -12,6 +12,10 @@
 > **Academic project**, 3rd semester, Advanced GenAI, MIT-ADT University
 > **Author:** Kashyap Barad · also see [HalluciGuard](https://github.com/kashyap1757/Hallucination-Mitigation), my LLM hallucination-mitigation pipeline
 
+![AgentForge demo: the agent plans, runs three SQL queries, answers 8, and the verifier confirms success](docs/assets/demo.gif)
+
+*Live run of the Streamlit demo on a held-out task: the teacher agent plans, calls `sql_query` three times, answers **8** (gold answer: 8), and the automatic verifier marks it a success. The 165 s run is sped up.*
+
 ---
 
 ## 💡 The idea in 30 seconds
