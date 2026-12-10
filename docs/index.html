@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentForge · live demo</title>
+<meta name="description" content="AgentForge: teaching a 1.5B model to use tools by distilling a 7B teacher agent. Replay real agent runs step by step.">
+<style>
+  :root {
+    --bg: #0e1116; --panel: #161b22; --panel2: #1c222b; --line: #2a313c;
+    --text: #e6e9ef; --muted: #8b95a5; --accent: #f0a63c; --ok: #3fb97a; --bad: #e5604f; --info: #5aa2f0; --violet: #a98bf0;
+    --mono: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+
+  header { padding: 54px 0 30px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font: 600 12px var(--mono); color: var(--accent); letter-spacing: .08em; text-transform: uppercase; }
+  h1 { font-size: 44px; margin: 8px 0 6px; letter-spacing: -.02em; }
+  .lede { font-size: 19px; color: #c5ccd8; max-width: 760px; margin: 0 0 22px; }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-weight: 600; font-size: 14px; cursor: pointer; }
+  .btn:hover { border-color: var(--accent); text-decoration: none; }
+  .btn.primary { background: var(--accent); color: #1a1205; border-color: var(--accent); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 30px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 26px; }
+  .stat span { color: var(--muted); font-size: 13px; }
+
+  section { padding: 44px 0 10px; }
+  h2 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 20px; max-width: 780px; }
+
+  .demo { display: grid; grid-template-columns: 300px 1fr; gap: 18px; align-items: start; }
+  .tasks { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; position: sticky; top: 14px; max-height: calc(100vh - 28px); overflow-y: auto; }
+  .tasks h3 { margin: 0; padding: 12px 14px 8px; font: 600 11px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+  .task { display: block; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--line); color: var(--text); padding: 10px 14px; cursor: pointer; font: inherit; font-size: 13.5px; }
+  .task:hover { background: var(--panel2); }
+  .task.active { background: var(--panel2); box-shadow: inset 3px 0 var(--accent); }
+  .task .dots { margin-top: 5px; display: flex; gap: 5px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+  .dot.y { background: var(--ok); } .dot.n { background: var(--bad); }
+
+  .stage { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; min-width: 0; }
+  .q { font-size: 20px; font-weight: 600; margin: 4px 0 14px; }
+  .meta { font: 12px var(--mono); color: var(--muted); }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+  .tab { padding: 7px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); color: var(--muted); cursor: pointer; font: 600 13px inherit; font-family: inherit; }
+  .tab.active { color: var(--text); border-color: var(--accent); }
+  .tab:disabled { opacity: .35; cursor: not-allowed; }
+  .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 10px 0 14px; border-bottom: 1px solid var(--line); }
+  .controls .spacer { flex: 1; }
+  .controls label { color: var(--muted); font-size: 13px; }
+  select { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; font: inherit; font-size: 13px; }
+
+  .timeline { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; min-height: 120px; }
+  .ev { border: 1px solid var(--line); border-left: 3px solid var(--muted); border-radius: 8px; background: var(--panel2); padding: 10px 12px; animation: in .25s ease; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .ev .k { font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 5px; }
+  .ev.plan { border-left-color: var(--violet); } .ev.plan .k { color: var(--violet); }
+  .ev.action { border-left-color: var(--info); } .ev.action .k { color: var(--info); }
+  .ev.observation { border-left-color: var(--ok); } .ev.observation .k { color: var(--ok); }
+  .ev.observation.err { border-left-color: var(--bad); } .ev.observation.err .k { color: var(--bad); }
+  .ev.reflection { border-left-color: var(--accent); } .ev.reflection .k { color: var(--accent); }
+  .ev.invalid { border-left-color: var(--bad); } .ev.invalid .k { color: var(--bad); }
+  .ev.final { border-left-color: var(--text); }
+  .ev ol { margin: 0; padding-left: 20px; }
+  .thought { color: #c5ccd8; font-style: italic; margin-bottom: 6px; }
+  pre { margin: 0; font: 12.5px/1.5 var(--mono); white-space: pre-wrap; word-break: break-word; color: #d5dbe5; background: #11151b; border-radius: 6px; padding: 8px 10px; max-height: 260px; overflow: auto; }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+
+  .verdict { margin-top: 16px; border-radius: 10px; padding: 14px 16px; display: none; }
+  .verdict.show { display: block; animation: in .3s ease; }
+  .verdict.y { background: rgba(63,185,122,.1); border: 1px solid rgba(63,185,122,.45); }
+  .verdict.n { background: rgba(229,96,79,.1); border: 1px solid rgba(229,96,79,.45); }
+  .verdict .big { font-size: 18px; font-weight: 700; }
+  .vgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+  .vgrid div { background: rgba(0,0,0,.2); border-radius: 8px; padding: 8px 10px; }
+  .vgrid b { display: block; font-size: 17px; } .vgrid span { color: var(--muted); font-size: 12px; }
+
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 14px; }
+  th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 12.5px; background: var(--panel2); }
+  tr:last-child td { border-bottom: 0; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; color: #c5ccd8; font-size: 14px; }
+  .card b { color: var(--text); display: block; margin-bottom: 4px; }
+
+  .pipe { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; counter-reset: s; }
+  .pipe div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; font-size: 13.5px; color: #c5ccd8; }
+  .pipe div::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #1a1205; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+  .pipe b { display: block; color: var(--text); margin-bottom: 3px; }
+
+  footer { margin-top: 50px; padding: 26px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
+
+  @media (max-width: 860px) {
+    h1 { font-size: 34px; }
+    .demo { grid-template-columns: 1fr; }
+    .tasks { position: static; max-height: 280px; }
+    .stats, .vgrid { grid-template-columns: repeat(2, 1fr); }
+    .cards, .pipe { grid-template-columns: 1fr; }
+    table { font-size: 12.5px; } th, td { padding: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Advanced GenAI · MIT-ADT University · Kashyap Barad</div>
+    <h1>🛠️ AgentForge</h1>
+    <p class="lede">Teaching a small open model to use tools by learning from a bigger one. A 7B teacher agent solves data tasks with SQL, Python and file tools; only verified runs are kept; a 1.5B student is QLoRA fine-tuned on them.</p>
+    <div class="links">
+      <a class="btn primary" href="#demo">▶ Watch the agent work</a>
+      <a class="btn" href="https://github.com/kashyap1757/AgentForge">View code on GitHub</a>
+      <a class="btn" href="https://github.com/kashyap1757/Hallucination-Mitigation">HalluciGuard (my other project)</a>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="demo">
+    <h2>Live demo: replay a real agent run</h2>
+    <p class="sub">Pick a held-out task and a model, then press Play. Every step below is a real recorded run from the evaluation in <code>results/</code>, unedited: the plan, each tool call, the tool's real output, the model's self-corrections, and the automatic verifier's verdict. No model runs in your browser; to run it live, use the Streamlit app in the repo.</p>
+    <div class="demo">
+      <nav class="tasks" id="tasks"></nav>
+      <div class="stage">
+        <div class="meta" id="tmeta"></div>
+        <div class="q" id="question">Loading runs…</div>
+        <div class="tabs" id="tabs"></div>
+        <div class="controls">
+          <button class="btn primary" id="play">▶ Play</button>
+          <button class="btn" id="step">Step</button>
+          <button class="btn" id="all">Show all</button>
+          <span class="spacer"></span>
+          <label for="speed">Speed</label>
+          <select id="speed"><option value="1400">Slow</option><option value="750" selected>Normal</option><option value="300">Fast</option></select>
+        </div>
+        <div class="timeline" id="timeline"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pilot results</h2>
+    <p class="sub">Student fine-tuned on only 20 verified teacher runs, tested on worlds it never saw. Small samples, so this is a pipeline check, not a final benchmark.</p>
+    <table id="results"></table>
+    <div class="cards">
+      <div class="card"><b>⚡ 3.2× faster, 34% fewer tokens</b>After fine-tuning the student stops rambling: latency 309 s → 96 s, output 1391 → 920 tokens.</div>
+      <div class="card"><b>🎯 It learned the shape of a good run</b>The base student often never answered or skipped tools. After fine-tuning, neither failure appeared.</div>
+      <div class="card"><b>⚠️ Accuracy hasn't moved yet</b>With 20 examples it picked up the format before the skill. The 100 / 300 / 600 data-size ablation tests this next.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <p class="sub">Every answer is checked in code against a gold value, so only correct, clean runs become training data.</p>
+    <div class="pipe">
+      <div><b>Generate tasks</b>11 multi-step templates over 25 synthetic worlds. Train and test use different worlds.</div>
+      <div><b>Teacher agent</b>Qwen2.5-7B in a LangGraph loop: plan → act → guardrail → tool → reflect.</div>
+      <div><b>Auto-verify</b>Gold answers computed in code; each run labelled success or a failure mode.</div>
+      <div><b>QLoRA fine-tune</b>Qwen2.5-1.5B in 4-bit, r=16, loss on assistant turns only. Fits an 8 GB laptop GPU.</div>
+      <div><b>Evaluate</b>Held-out worlds plus GSM8K and BFCL subsets: success, tool validity, latency, tokens.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">AgentForge · academic project, 3rd semester · <a href="https://github.com/kashyap1757/AgentForge">github.com/kashyap1757/AgentForge</a> · demo data rebuilt with <code>python scripts/build_pages_demo.py</code></div>
+</footer>
+
+<script>
+const ORDER = ["teacher", "student_base", "student_ft"];
+const SHORT = { teacher: "Teacher 7B", student_base: "Student 1.5B base", student_ft: "Student 1.5B fine-tuned" };
+const MODES = { success: "Success", wrong_answer: "Wrong answer", tool_error_loop: "Stuck in a tool-error loop", no_final_answer: "Never gave a final answer", answered_without_tools: "Answered without using tools" };
+let DATA, task, model, shown = 0, timer = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const pct = x => (x * 100).toFixed(1) + "%";
+
+fetch("demo/runs.json").then(r => r.json()).then(d => { DATA = d; init(); })
+  .catch(() => { $("question").textContent = "Could not load demo/runs.json."; });
+
+function init() {
+  const S = DATA.summaries;
+  $("stats").innerHTML = [
+    ["3.2×", "faster student after fine-tuning"],
+    ["34%", "fewer output tokens"],
+    [pct(S.teacher.success_rate), "teacher success on held-out tasks"],
+    ["8 GB", "laptop GPU is all it needs"],
+  ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+
+  $("results").innerHTML = `<tr><th>Model</th><th>Task success</th><th>Tool-call validity</th><th>Tool-call success</th><th>Avg steps</th><th>Avg latency</th><th>Avg output tokens</th></tr>` +
+    ORDER.map(k => { const s = S[k]; return `<tr><td>${esc(DATA.labels[k])}</td><td>${pct(s.success_rate)}</td><td>${pct(s.tool_call_validity)}</td><td>${pct(s.tool_call_success)}</td><td>${s.avg_steps}</td><td>${Math.round(s.avg_latency_s)} s</td><td>${Math.round(s.avg_completion_tokens)}</td></tr>`; }).join("");
+
+  const all3 = DATA.tasks.filter(t => ORDER.every(k => t.runs[k]));
+  const rest = DATA.tasks.filter(t => !all3.includes(t));
+  const item = t => `<button class="task" data-id="${t.task_id}">${esc(t.question)}<div class="dots">${ORDER.map(k => t.runs[k] ? `<span class="dot ${t.runs[k].correct ? "y" : "n"}" title="${SHORT[k]}: ${t.runs[k].correct ? "correct" : "wrong"}"></span>` : "").join("")}</div></button>`;
+  $("tasks").innerHTML = `<h3>All 3 models · compare them</h3>${all3.map(item).join("")}<h3>Teacher only</h3>${rest.map(item).join("")}`;
+  $("tasks").onclick = e => { const b = e.target.closest(".task"); if (b) pick(b.dataset.id); };
+  $("play").onclick = play; $("step").onclick = () => { stop(); next(); }; $("all").onclick = () => { stop(); while (next()); };
+  pick(all3[0].task_id, "teacher");
+}
+
+function pick(id, m) {
+  task = DATA.tasks.find(t => t.task_id === id);
+  document.querySelectorAll(".task").forEach(b => b.classList.toggle("active", b.dataset.id === id));
+  $("tmeta").textContent = `${task.task_id} · template: ${task.template} · held-out world`;
+  $("question").textContent = task.question;
+  $("tabs").innerHTML = ORDER.map(k => `<button class="tab" data-m="${k}" ${task.runs[k] ? "" : "disabled"}>${SHORT[k]}${task.runs[k] ? (task.runs[k].correct ? " ✓" : " ✗") : ""}</button>`).join("");
+  $("tabs").querySelectorAll(".tab").forEach(b => b.onclick = () => setModel(b.dataset.m));
+  setModel(m && task.runs[m] ? m : (task.runs[model] ? model : "teacher"));
+}
+
+function setModel(m) {
+  stop(); model = m; shown = 0;
+  $("tabs").querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.m === m));
+  $("timeline").innerHTML = `<div class="empty">Press ▶ Play to watch <b>${SHORT[m]}</b> solve this task (${task.runs[m].events.length} recorded steps).</div>`;
+  $("verdict").className = "verdict"; $("play").textContent = "▶ Play";
+}
+
+function render(e) {
+  const t = e.type;
+  if (t === "plan") return `<div class="ev plan"><div class="k">Plan</div><ol>${e.plan.map(p => `<li>${esc(p)}</li>`).join("")}</ol></div>`;
+  if (t === "action") {
+    const a = e.args || {}, body = a.query === "" ? "(list all files)" : (a.query ?? a.code ?? a.expression ?? a.path ?? JSON.stringify(a, null, 2));
+    return `<div class="ev action"><div class="k">Tool call · ${esc(e.tool)}</div>${e.thought ? `<div class="thought">${esc(e.thought)}</div>` : ""}<pre>${esc(body)}</pre></div>`;
+  }
+  if (t === "observation") return `<div class="ev observation ${e.ok ? "" : "err"}"><div class="k">${e.ok ? "Tool output" : "Tool error"} · ${esc(e.tool)}</div><pre>${esc(e.text)}</pre></div>`;
+  if (t === "reflection") return `<div class="ev reflection"><div class="k">Reflection · self-correction</div><div>${esc(e.text)}</div></div>`;
+  if (t === "invalid") return `<div class="ev invalid"><div class="k">Rejected by guardrail</div><div class="thought">${esc(e.error)}</div><pre>${esc(e.text)}</pre></div>`;
+  if (t === "final") return `<div class="ev final"><div class="k">Final answer</div>${e.thought ? `<div class="thought">${esc(e.thought)}</div>` : ""}<div style="font-size:20px;font-weight:700">${esc(e.answer)}</div></div>`;
+  return `<div class="ev"><div class="k">${esc(t)}</div><pre>${esc(e.text)}</pre></div>`;
+}
+
+function next() {
+  const run = task.runs[model], evs = run.events;
+  if (shown === 0) $("timeline").innerHTML = "";
+  if (shown >= evs.length) { verdict(run); return false; }
+  $("timeline").insertAdjacentHTML("beforeend", render(evs[shown++]));
+  if (timer) $("timeline").lastElementChild.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  if (shown >= evs.length) { verdict(run); return false; }
+  return true;
+}
+
+function verdict(run) {
+  const v = $("verdict");
+  if (v.classList.contains("show")) return;
+  stop(); $("play").textContent = "↺ Replay";
+  v.className = "verdict show " + (run.correct ? "y" : "n");
+  v.innerHTML = `<div class="big">${run.correct ? "✓ Verifier: correct" : "✗ Verifier: " + esc(MODES[run.failure_mode] || run.failure_mode)}</div>
+    <div>Agent answered <b>${esc(run.final_answer ?? "nothing")}</b> · gold answer computed in code: <b>${esc(task.gold)}</b></div>
+    <div class="vgrid"><div><b>${run.steps}</b><span>steps</span></div><div><b>${run.n_tool_calls}</b><span>tool calls (${run.n_tool_errors} errors)</span></div>
+    <div><b>${Math.round(run.latency_s)} s</b><span>real run time</span></div><div><b>${run.completion_tokens}</b><span>output tokens</span></div></div>`;
+  if (timer === null) v.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function play() {
+  if (timer) { stop(); return; }
+  if ($("verdict").classList.contains("show")) setModel(model);
+  $("play").textContent = "⏸ Pause";
+  timer = setInterval(() => { if (!next()) stop(); }, +$("speed").value);
+  next();
+}
+function stop() { if (timer) clearInterval(timer); timer = null; if ($("play").textContent === "⏸ Pause") $("play").textContent = "▶ Play"; }
+</script>
+</body>
+</html>

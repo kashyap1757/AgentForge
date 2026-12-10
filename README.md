@@ -9,6 +9,8 @@
 ![Streamlit](https://img.shields.io/badge/Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-12%20passing-brightgreen)
 
+### ▶ [Try the live demo](https://kashyap1757.github.io/AgentForge/): replay real agent runs step by step and compare the teacher with the student before and after fine-tuning
+
 > **Academic project**, 3rd semester, Advanced GenAI, MIT-ADT University
 > **Author:** Kashyap Barad · also see [HalluciGuard](https://github.com/kashyap1757/Hallucination-Mitigation), my LLM hallucination-mitigation pipeline
 
